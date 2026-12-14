@@ -1,4 +1,4 @@
 +++
 title = "Projects"
 +++
-Here are some projects I make for computer graphics, learning and fun
+I build these projects to learn computer graphics, explore data, and have fun.

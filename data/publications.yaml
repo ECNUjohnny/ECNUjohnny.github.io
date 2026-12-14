@@ -1,0 +1,24 @@
+- slug: text-to-fluid
+  title: "Text-to-Fluid: Semantic Authoring of Fluid Simulation via Large Language Models"
+  authors: [Xubin Du, Juanjie Luo, Changbo Wang, Chenhui Li, Junyan Zhou, Nan Xiang]
+  venue: CAD/Graphics
+  en:
+    conference: International Conference on Computer-Aided Design and Computer Graphics
+    description: A fine-tuned language model interprets the emotion in a user’s text and adjusts visual properties such as the color of a simulated fluid.
+    contribution: I fine-tuned the model and wrote a cartoon-style shader in Unity to render the fluid using smoothed particle hydrodynamics (SPH).
+  zh-cn:
+    conference: 计算机辅助设计与计算机图形学国际会议
+    description: 用户输入一段文字，语言模型识别其中的情感，再据此调整模拟流体的颜色等视觉属性。
+    contribution: 我微调了语言模型，并在 Unity 中为光滑粒子流体动力学（SPH）模拟编写了卡通风格的流体着色器。
+
+- slug: text-driven-terrain
+  title: Text-Driven Joint Generation of Terrain Geometry and Texture in a Shared Latent Space
+  authors: [Junyan Zhou, Yunze Han, Haizhou Zhu, Chenhui Li]
+  venue: ICME
+  status: under_review
+  en:
+    description: Given a text prompt, a latent diffusion model jointly generates a terrain height map and its matching color texture in a shared latent space.
+    contribution: I built a dataset, experimented with U-Net and DiT architectures, and used the Segment Anything Model (SAM) to reconstruct high-resolution textures.
+  zh-cn:
+    description: 给定一段文字描述，潜在扩散模型在共享潜空间中同时生成地形高度图和与之匹配的彩色纹理。
+    contribution: 我构建了数据集，在上面试验了 U-Net 和 DiT 两种架构，并用 Segment Anything Model（SAM）重建高分辨率纹理。

@@ -1,0 +1,13 @@
+{{/* Keep titles, author order and review status identical across translations. */}}
+{{ .EnableAllLanguages }}
+{{ range $i, $paper := hugo.Data.publications }}
+  {{ $text := index $paper site.Language.Lang }}
+  {{ $.AddPage (dict
+    "path" $paper.slug
+    "weight" (add $i 1)
+    "title" $paper.title
+    "description" $text.description
+    "params" (dict "byline" $paper.authors "venue" $paper.venue "conference" $text.conference "status" $paper.status)
+    "content" (dict "mediaType" "text/markdown" "value" (printf "%s\n\n%s" $text.description $text.contribution))
+  ) }}
+{{ end }}

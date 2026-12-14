@@ -33,16 +33,16 @@
 
       <div class="project-links">
         {{ if .Params.external_link }}
-          <a href="{{ .Params.external_link }}" target="_blank">● Website</a>
+          <a href="{{ .Params.external_link }}" target="_blank" rel="noopener">{{ i18n "website" }}</a>
         {{ end }}
         {{ if .Params.repo }}
-          <a href="{{ .Params.repo }}" target="_blank">■ Code</a>
+          <a href="{{ .Params.repo }}" target="_blank" rel="noopener">{{ i18n "code" }}</a>
         {{ end }}
-        {{if .Params.video}}
-          <a href = "{{ .Params.vidoe }}" target = "_blank">▶ Video</a>
+        {{ with .Params.video }}
+          <a href="{{ . }}" target="_blank" rel="noopener">{{ i18n "video" }}</a>
         {{ end }}
-        {{if .Content}}
-          <a href = "{{ .Permalink }}">▼ Detail</a>
+        {{ if .Content }}
+          <a href="{{ .RelPermalink }}">{{ i18n "details" }}</a>
         {{ end }}
       </div>
     </div>

@@ -1,6 +1,6 @@
 +++
 authors = "Johnny"
-title = "Mathematical formula of LaTex"
+title = "LaTeX 数学公式速查"
 date = "2026-04-13"
 tags = [
    "markdown"
@@ -81,9 +81,9 @@ c & d
 ```
 
 $$
-\begin{bmatrix}  
-a & b \\  
-c & d  
+\begin{bmatrix}
+a & b \\
+c & d
 \end{bmatrix}
 $$
 
@@ -96,8 +96,8 @@ c & d
 ```
 
 $$
-\begin{vmatrix}  
-a & b \\  
-c & d  
+\begin{vmatrix}
+a & b \\
+c & d
 \end{vmatrix}
 $$

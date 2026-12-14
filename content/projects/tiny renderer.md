@@ -1,14 +1,12 @@
 +++
-title = "tiny renderer"
+title = "Tiny Renderer"
 date = "2026-10-17"
 image = "/images/albedo.png"
-description = "a tiny render"
+description = "My implementation of a small software renderer."
 external_link = ""
 repo = "https://github.com/ECNUjohnny/tinyrenderer/tree/My-branch"
 +++
 
+I came across Tiny Renderer on the GAMES101 forum. I forked the original repository and followed the author’s *Playing with Code* tutorials to build my own software renderer.
 
-A tiny render that I heard from the Games 101 course and try to implement it with the official instruction in website "Playing with code", which belongs to the author of the original repository 
-
-
-![](images/shadow.png "")
+![Shadow rendering example](/images/shadow.png)

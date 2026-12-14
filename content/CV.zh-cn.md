@@ -1,10 +1,9 @@
 +++
 title = "简历"
-slug = "CV"
+slug = "cv"
+description = "周君岩的中文简历"
 +++
 
-<iframe src = "/pdf/CV.pdf" width = "100%" height = "900px" style = "border: none;">
+<a href="/pdf/CV.zh-cn.pdf" download>下载中文简历（PDF）</a> · <a href="/pdf/CV.pdf" lang="en" hreflang="en">English CV</a>
 
-这个浏览器不支持PDF阅读。请在这里下载简历 <a href = "/pdf/CV.pdf">Download</a>
-
-</iframe>
+<iframe class="cv-preview" title="周君岩的中文简历" src="/pdf/CV.zh-cn.pdf"></iframe>

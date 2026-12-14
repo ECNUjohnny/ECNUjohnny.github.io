@@ -1,8 +1,9 @@
-baseURL = "http://ecnujohnny.github.io"
-title = "johnny"
+baseURL = "https://ecnujohnny.github.io/"
+title = "Johnny"
 theme = "hugo-coder"
-languageCode = "en"
+locale = "en"
 defaultContentLanguage = "en"
+ignoreFiles = ['\.pt-br\.md$']
 enableEmoji = true
 
 [pagination]
@@ -28,11 +29,11 @@ block = [['\[', '\]'], ['$$', '$$']]
 inline = [['\(', '\)'], ['$', '$']]
 
 [params]
-author = "Johnny"
+author = "Junyan Zhou"
 # license = '<a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA-4.0</a>'
-description = "Johny's personal website"
-keywords = "blog,developer,personal"
-info = ["Graphics student"]
+description = "Junyan Zhou’s personal website"
+keywords = "computer graphics, blog, projects, publications, CV"
+info = ["Computer graphics", "East China Normal University"]
 avatarURL = "images/avatar.jpg"
 #gravatar = "john.doe@example.com"
 dateFormat = "January 2, 2006"
@@ -172,74 +173,75 @@ weight = 4
 url = "https://www.linkedin.com/in/johnny-lynd-90ab34405/"
 
 [languages.en]
-languageName = ":uk:"
+label = "English"
 
 [[languages.en.menu.main]]
 name = "About"
 weight = 1
-url = "about/"
+pageRef = "/about"
 
 [[languages.en.menu.main]]
 name = "Blog"
 weight = 2
-url = "posts/"
+pageRef = "/posts"
 
 [[languages.en.menu.main]]
 name = "Projects"
 weight = 3
-url = "/projects/"
+pageRef = "/projects"
 
 [[languages.en.menu.main]]
 name = "Publications"
 weight = 4
-url = "/publication/"
+pageRef = "/publication"
 
 [[languages.en.menu.main]]
 name = "Running"
 weight = 5
-url = "https://ecnujohnny.github.io/running"
+url = "/running/"
 
 [[languages.en.menu.main]]
 name = "CV"
 weight = 6
-url = "/CV"
+pageRef = "/CV"
 
 [languages.zh-cn]
-languageName = "中文"
+label = "中文"
 title = "周君岩"
 
 [languages.zh-cn.params]
 author = "周君岩"
-info = "图形学学生"
+info = ["计算机图形学", "华东师范大学"]
 description = "周君岩的个人网站"
-keywords = "博客, 项目展示, 个人简历"
+keywords = "计算机图形学, 博客, 项目, 论文, 简历"
+dateFormat = "2006年1月2日"
 
 [[languages.zh-cn.menu.main]]
 name = "关于"
 weight = 1
-url = "/about"
+pageRef = "/about"
 
 [[languages.zh-cn.menu.main]]
 name = "博客"
 weight = 2
-url = "/posts/"
+pageRef = "/posts"
 
 [[languages.zh-cn.menu.main]]
 name = "项目"
 weight = 3
-url = "/projects/"
+pageRef = "/projects"
 
 [[languages.zh-cn.menu.main]]
 name = "论文"
 weight = 4
-url = "/publication/"
+pageRef = "/publication"
 
 [[languages.zh-cn.menu.main]]
 name = "运动"
 weight = 5
-url = "https://ecnujohnny.github.io/running"
+url = "/running/"
 
 [[languages.zh-cn.menu.main]]
 name = "简历"
 weight = 6
-url = "/CV"
+pageRef = "/CV"

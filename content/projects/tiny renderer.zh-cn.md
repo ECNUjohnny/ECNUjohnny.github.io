@@ -1,12 +1,12 @@
 +++
-title = "K-means图像处理"
+title = "微型渲染器"
 date = "2026-10-17"
 image = "/images/albedo.png"
-description = "微型渲染器"
+description = "我动手实现的一个小型软件渲染器。"
 external_link = ""
 repo = "https://github.com/ECNUjohnny/tinyrenderer/tree/My-branch"
 +++
 
-![](images/shadow.png)
+我在 GAMES101 课程论坛上了解到 Tiny Renderer，于是 fork 了原作者的仓库，跟着作者的 *Playing with Code* 教程自己实现了一个软件渲染器。
 
-我从Games 101课程论坛上听说了这个项目，因此就fork了原作者的仓库，并且试着根据作者的教程自己实现了一下.
+![阴影渲染示例](/images/shadow.png)

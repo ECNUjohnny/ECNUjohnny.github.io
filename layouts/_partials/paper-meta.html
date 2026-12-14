@@ -1,0 +1,11 @@
+<div class="paper-authors" lang="en">
+  {{- range $i, $name := .Params.byline -}}
+    {{- if $i }}, {{ end -}}
+    {{- if eq $name "Junyan Zhou" }}<strong>{{ $name }}</strong>{{ else }}{{ $name }}{{ end -}}
+  {{- end -}}
+</div>
+<div class="paper-venue">
+  <strong>{{ .Params.venue }}</strong>
+  {{ with .Params.conference }} · {{ . }}{{ end }}
+  {{ with .Params.status }}<span class="paper-status">{{ i18n . }}</span>{{ end }}
+</div>

@@ -7,23 +7,21 @@ tags = ["c++"]
 
 +++
 
-```
-char *str;
-
+```cpp
+const char *str = "1/2/3 1/2/3 1/2/3";
 int a, b, c;
 int offset = 0, chars = 0;
 
-while (ssccanf(str + offset, "%d/%d/%d%n", &a, &b, &c, &chars))
+while (sscanf(str + offset, "%d/%d/%d%n", &a, &b, &c, &chars) == 3)
 {
     offset += chars;
 }
-
 ```
 
 -------
 
-if we want to read data like "1/2/3 1/2/3 1/2/3" and extract the number included in it, we can use codes like above. 
+The loop reads three integers at a time and advances the starting position to the next group.
 
-we can use "%n" in sscanf function to record how many chars we have processed(including those chars that are not actually readed, like " ").
+`%n` records the number of characters consumed by the current call to `sscanf`, including skipped whitespace. It does not count toward the number of successful assignments.
 
-"sscanf" allows you to read specific format of datas from a string. It will only skip chars like " ", "\t", so we should put the first pointer at a chars like these or the chars we want to read
+`%d` skips leading whitespace such as spaces and tabs. Include separators such as slashes explicitly in the format string.

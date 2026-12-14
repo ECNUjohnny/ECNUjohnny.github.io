@@ -1,13 +1,13 @@
 +++
 authors = "Johnny"
-title = "Mathematical formula of LaTex"
+title = "LaTeX Math Reference"
 date = "2026-04-13"
 tags = [
    "markdown"
 ]
 +++
 
-Here are some s and their outcomes in Markdown(which is also right in LaTex system)
+These examples pair LaTeX source with the math it produces in Markdown.
 
 **generic symbol**: 
 

@@ -1,12 +1,12 @@
 +++
-title = "K-means图像处理"
+title = "K-means 图像处理"
 date = "2026-04-12"
 image = "/images/image-process.png"
-description = "用k-means算法处理一个图像的像素"
+description = "用 K-means 算法按颜色对图像像素进行聚类。"
 external_link = "/demo/kmeans image process.html"
 repo = "https://github.com/ECNUjohnny/Code/tree/main/html"
 +++
 
-对图像像素执行k均值算法，并将最终数据可视化。
+这个演示用 K-means 算法按颜色对像素进行聚类，并展示处理后的图像。
 
-![](/images/image-process.png "User Interface")
+![K-means 图像处理演示](/images/image-process.png)

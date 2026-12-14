@@ -1,10 +1,9 @@
 +++
 title = "CV"
-slug = "CV"
+slug = "cv"
+description = "Junyan Zhou’s CV in English"
 +++
 
-<iframe src = "/pdf/CV.pdf" width = "100%" height = "900px" style = "border: none;">
+<a href="/pdf/CV.pdf" download>Download CV (PDF)</a> · <a href="/pdf/CV.zh-cn.pdf" lang="zh-CN" hreflang="zh-CN">中文简历</a>
 
-This broswer does not support PDF. Please download it at <a href = "/pdf/CV.pdf">Download</a>
-
-</iframe>
+<iframe class="cv-preview" title="Junyan Zhou’s CV" src="/pdf/CV.pdf"></iframe>

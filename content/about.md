@@ -1,11 +1,13 @@
 +++
 title = "About"
-description = "About me"
+description = "Junyan Zhou, a computer science undergraduate at East China Normal University interested in computer graphics."
 date = "2026-04-11"
 aliases = ["about-us", "about-hugo", "contact"]
 author = "Johnny"
 +++
 
-I am currently a student in undergraduate institute of East China Normal University (and that's why my avatar's name is ECNUjohnny). My future plan is to pursue a Phd degree in the USA, so perhaps in the future I will become "Taxas-Austain johnny", "Ohio-State johnny", or even "MIT johnny" if you think I can achieve such achievement!
+I’m Junyan Zhou (Johnny), a computer science undergraduate at East China Normal University in Shanghai. That’s where the “ECNU” in my handle, **ECNUjohnny**, comes from. I hope to pursue a PhD in the US. Maybe one day I’ll go by “UT Austin Johnny,” “Ohio State Johnny,” or even “MIT Johnny”!
 
-My major direction is Computer Graphics and I am doing some pertinent researches supervised and instructed by Professor ChenHui Li (Chenhui.Li), and I also study some basic algorithms as a way to hone my cerebral skills. Meanwhile, I am trying to make a game project myself as my interest.
+I study computer graphics with Professor Chenhui Li. My [research]({{< relref "/publication" >}}) explores how text can guide fluid simulation and the generation of terrain geometry and textures.
+
+In my spare time, I practice algorithms and build a 3D game in Unity. You can browse my [projects]({{< relref "/projects" >}}) or [read my CV]({{< relref "/CV" >}}).

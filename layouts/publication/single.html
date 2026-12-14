@@ -1,0 +1,13 @@
+{{ define "title" }}{{ .Title }} · {{ .Site.Title }}{{ end }}
+{{ define "content" }}
+<section class="container page publications">
+  <article class="paper">
+    <header>
+      <a href="{{ .Parent.RelPermalink }}">← {{ .Parent.Title }}</a>
+      <h1 class="title" lang="en">{{ .Title }}</h1>
+      {{ partial "paper-meta.html" . }}
+    </header>
+    {{ .Content }}
+  </article>
+</section>
+{{ end }}

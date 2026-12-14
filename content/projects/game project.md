@@ -1,9 +1,9 @@
 +++
-title = "Game project"
+title = "3D Game Project"
 date = "2026-04-16"
-description = "This is a game I am currently making"
+description = "A 3D game I’m building with Unity, Blender, and C#."
 repo = "https://github.com/ECNUjohnny/Game-Project"
 image = "/images/game.png"
 +++
 
-Well, since I have an interest in playing games like most of the people do, and my major is computer graphics, so I am trying to make a 3D game myself. This game is made with unity engine and try to mimic the style of the renowned artcraft "RedDead: Redemption2".
+I love playing games, and studying computer graphics made me want to build one of my own. I’m using Unity, Blender, and C# to develop a 3D game inspired by *Red Dead Redemption 2*.

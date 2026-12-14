@@ -1,7 +1,7 @@
 +++
 
 authors = "Johnny"
-title = "align corner"
+title = "Corner Alignment in Upsampling"
 date = "2026-09-14"
 tags = [
     "python",
@@ -12,4 +12,4 @@ tags = [
 
 ![](/images/align-corner.png)
 
-Two ways of align for upsampling. In pytorch's function "interpolation", we can use parameter "align_corner (bool)" to chooose which method to use. 
+The diagram shows two ways to align pixels when upsampling. In PyTorch’s `interpolate` function, the Boolean parameter `align_corners` controls whether the corners line up.

@@ -1,0 +1,30 @@
+<nav class="navigation">
+  <section class="container">
+    <a class="navigation-title" href="{{ .Site.Home.RelPermalink }}">{{ .Site.Title }}</a>
+    <input type="checkbox" id="menu-toggle" />
+    <label class="menu-button float-right" for="menu-toggle">
+      <i class="fa-solid fa-bars fa-fw" aria-hidden="true"></i>
+      <span class="sr-only">{{ i18n "menu" }}</span>
+    </label>
+    <ul class="navigation-list">
+      {{ range .Site.Menus.main }}
+        <li class="navigation-item">
+          <a class="navigation-link" href="{{ .URL }}">{{ .Name }}</a>
+        </li>
+      {{ end }}
+      {{ if hugo.IsMultilingual }}
+        {{/* Match the archive page as well as the section when switching languages. */}}
+        {{ $suffix := "" }}
+        {{ if or (eq .Kind "term") (eq .Kind "taxonomy") (and .IsSection (eq .Section "posts")) }}
+          {{ $suffix = strings.TrimPrefix .RelPermalink .Paginator.URL }}
+        {{ end }}
+        <li class="navigation-item menu-separator" aria-hidden="true"><span>|</span></li>
+        {{ range .Translations | default .Site.Home.Translations }}
+          <li class="navigation-item">
+            <a href="{{ .RelPermalink }}{{ $suffix }}" lang="{{ .Language.Lang }}" hreflang="{{ .Language.Lang }}">{{ .Language.Label }}</a>
+          </li>
+        {{ end }}
+      {{ end }}
+    </ul>
+  </section>
+</nav>
