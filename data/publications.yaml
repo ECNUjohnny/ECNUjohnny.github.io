@@ -2,6 +2,7 @@
   title: "Text-to-Fluid: Semantic Authoring of Fluid Simulation via Large Language Models"
   authors: [Xubin Du, Juanjie Luo, Changbo Wang, Chenhui Li, Junyan Zhou, Nan Xiang]
   venue: CAD/Graphics
+  status: under_review
   en:
     conference: International Conference on Computer-Aided Design and Computer Graphics
     description: A fine-tuned language model interprets the emotion in a user’s text and adjusts visual properties such as the color of a simulated fluid.
