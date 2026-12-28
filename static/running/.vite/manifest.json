@@ -1,20 +1,20 @@
 {
-  "_mapbox-gl-yelLUtpE.js": {
-    "file": "assets/mapbox-gl-yelLUtpE.js",
+  "_mapbox-gl-y7JzDQRE.js": {
+    "file": "assets/mapbox-gl-y7JzDQRE.js",
     "name": "mapbox-gl",
     "imports": [
       "index.html"
     ]
   },
-  "_polyline-CsW-oBdp.js": {
-    "file": "assets/polyline-CsW-oBdp.js",
+  "_polyline-BMLdr1FC.js": {
+    "file": "assets/polyline-BMLdr1FC.js",
     "name": "polyline",
     "imports": [
       "index.html"
     ]
   },
   "assets/github.svg": {
-    "file": "assets/github-B9-zKx97.js",
+    "file": "assets/github-DI6hPvWy.js",
     "name": "github",
     "src": "assets/github.svg",
     "isDynamicEntry": true,
@@ -23,7 +23,7 @@
     ]
   },
   "assets/github_2026.svg": {
-    "file": "assets/github_2026-CCPMdSbG.js",
+    "file": "assets/github_2026-5LZov7oT.js",
     "name": "github_2026",
     "src": "assets/github_2026.svg",
     "isDynamicEntry": true,
@@ -32,7 +32,7 @@
     ]
   },
   "assets/grid.svg": {
-    "file": "assets/grid-i1d0TkMZ.js",
+    "file": "assets/grid-DQHn4Wxn.js",
     "name": "grid",
     "src": "assets/grid.svg",
     "isDynamicEntry": true,
@@ -41,7 +41,7 @@
     ]
   },
   "assets/mol.svg": {
-    "file": "assets/mol-libNDhEM.js",
+    "file": "assets/mol-CbCdiWkC.js",
     "name": "mol",
     "src": "assets/mol.svg",
     "isDynamicEntry": true,
@@ -50,7 +50,7 @@
     ]
   },
   "assets/mol_cycling.svg": {
-    "file": "assets/mol_cycling-xz4v1LbW.js",
+    "file": "assets/mol_cycling-D1iS5L-l.js",
     "name": "mol_cycling",
     "src": "assets/mol_cycling.svg",
     "isDynamicEntry": true,
@@ -59,7 +59,7 @@
     ]
   },
   "assets/mol_running.svg": {
-    "file": "assets/mol_running-I6kuvPpP.js",
+    "file": "assets/mol_running-TDlXEQwJ.js",
     "name": "mol_running",
     "src": "assets/mol_running.svg",
     "isDynamicEntry": true,
@@ -68,7 +68,7 @@
     ]
   },
   "assets/mol_walking.svg": {
-    "file": "assets/mol_walking-CJ2O0CPv.js",
+    "file": "assets/mol_walking-C-qhezbZ.js",
     "name": "mol_walking",
     "src": "assets/mol_walking.svg",
     "isDynamicEntry": true,
@@ -77,7 +77,7 @@
     ]
   },
   "assets/year_2026.svg": {
-    "file": "assets/year_2026-DcOdXX6H.js",
+    "file": "assets/year_2026-BfXTnO6f.js",
     "name": "year_2026",
     "src": "assets/year_2026.svg",
     "isDynamicEntry": true,
@@ -86,7 +86,7 @@
     ]
   },
   "assets/year_summary_2026.svg": {
-    "file": "assets/year_summary_2026-B6dEapCV.js",
+    "file": "assets/year_summary_2026-F4g-1E_z.js",
     "name": "year_summary_2026",
     "src": "assets/year_summary_2026.svg",
     "isDynamicEntry": true,
@@ -95,7 +95,7 @@
     ]
   },
   "index.html": {
-    "file": "assets/index-DVrPEMJu.js",
+    "file": "assets/index-COgg_mIq.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
@@ -104,7 +104,7 @@
       "src/themes/classic/index.tsx"
     ],
     "assets": [
-      "assets/activities-Df3mNjtJ.json"
+      "assets/activities-C5bNmxpL.json"
     ]
   },
   "src/assets/china-provinces.json": {
@@ -114,17 +114,17 @@
     "isDynamicEntry": true
   },
   "src/static/activities.json": {
-    "file": "assets/activities-Df3mNjtJ.json",
+    "file": "assets/activities-C5bNmxpL.json",
     "src": "src/static/activities.json"
   },
   "src/themes/classic/index.tsx": {
-    "file": "assets/classic-D9QhwRMs.js",
+    "file": "assets/classic-iYqB6btX.js",
     "name": "classic",
     "src": "src/themes/classic/index.tsx",
     "isDynamicEntry": true,
     "imports": [
       "index.html",
-      "_polyline-CsW-oBdp.js"
+      "_polyline-BMLdr1FC.js"
     ],
     "dynamicImports": [
       "assets/year_2026.svg",
@@ -136,7 +136,7 @@
       "assets/mol_cycling.svg",
       "assets/mol_running.svg",
       "assets/mol_walking.svg",
-      "_mapbox-gl-yelLUtpE.js",
+      "_mapbox-gl-y7JzDQRE.js",
       "src/themes/classic/static/run_countries.ts"
     ],
     "css": [
@@ -147,7 +147,7 @@
     ]
   },
   "src/themes/classic/static/run_countries.ts": {
-    "file": "assets/run_countries-Y7hgzwZd.js",
+    "file": "assets/run_countries-ClQQN_oG.js",
     "name": "run_countries",
     "src": "src/themes/classic/static/run_countries.ts",
     "isDynamicEntry": true,
@@ -160,14 +160,14 @@
     "src": "src/themes/classic/static/world.zh.json"
   },
   "src/themes/dashboard/index.tsx": {
-    "file": "assets/dashboard-Ciqa59EJ.js",
+    "file": "assets/dashboard-CFnrI7A0.js",
     "name": "dashboard",
     "src": "src/themes/dashboard/index.tsx",
     "isDynamicEntry": true,
     "imports": [
       "index.html",
-      "_mapbox-gl-yelLUtpE.js",
-      "_polyline-CsW-oBdp.js"
+      "_mapbox-gl-y7JzDQRE.js",
+      "_polyline-BMLdr1FC.js"
     ],
     "dynamicImports": [
       "src/assets/china-provinces.json"
